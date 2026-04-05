@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-meta-highlight: #22C0FF;
+  --background-image-meta-gradient: linear-gradient(90deg, #2AD8FF 0%, #0067FF 100%);
+  
+  /* Mantendo a tipografia oficial */
+  --font-sans: 'Montserrat', var(--font-geist-sans);
+
+  /* Mapeamento Nativo Shadcn */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+}
+
+:root {
+  /* Identidade Meta via Variáveis Shadcn */
+  --background: #f8fafc;         /* Slate 50 (Nativo Shadcn) */
+  --foreground: #131936;         /* Azul Escuro Meta */
+  
+  --primary: #131936;            /* Azul Escuro Meta */
+  --primary-foreground: #F4F7FF;
+  
+  --card: #ffffff;
+  --card-foreground: #131936;
+  
+  --border: #e2e8f0;             /* Borda suave padrão Shadcn */
+  --radius: 0.5rem;              /* Arredondamento padrão Shadcn */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  
+  /* Em vez de *, aplicamos apenas a elementos comuns de layout e inputs */
+  div, header, section, footer, nav, input, button, textarea {
+    border-color: var(--border);
+  }
+
+  h1, h2, h3 { 
+    @apply uppercase font-bold tracking-tight; 
+  }
+}
