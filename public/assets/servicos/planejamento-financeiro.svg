@@ -1,0 +1,28 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#111B39"/>
+  <rect x="64" y="64" width="1072" height="672" rx="36" fill="url(#fundo)"/>
+  <text x="96" y="124" fill="#F4F7FF" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">
+    PLANEJAMENTO FINANCEIRO
+  </text>
+  <rect x="180" y="226" width="810" height="420" rx="36" fill="#F4F7FF"/>
+  <path d="M264 548H918" stroke="#D4DCEF" stroke-width="10" stroke-linecap="round"/>
+  <rect x="300" y="426" width="88" height="122" rx="18" fill="#8CB7FF"/>
+  <rect x="438" y="356" width="88" height="192" rx="18" fill="#4C8DFF"/>
+  <rect x="576" y="296" width="88" height="252" rx="18" fill="#22C0FF"/>
+  <rect x="714" y="240" width="88" height="308" rx="18" fill="#131936"/>
+  <path d="M278 360L410 326L556 348L690 248L864 210" stroke="#131936" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="278" cy="360" r="16" fill="#22C0FF"/>
+  <circle cx="410" cy="326" r="16" fill="#22C0FF"/>
+  <circle cx="556" cy="348" r="16" fill="#22C0FF"/>
+  <circle cx="690" cy="248" r="16" fill="#22C0FF"/>
+  <circle cx="864" cy="210" r="16" fill="#22C0FF"/>
+  <path d="M870 500L958 412L1008 462L1052 382" stroke="#F4F7FF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="870" cy="500" r="46" fill="#22C0FF" fill-opacity="0.22"/>
+  <circle cx="958" cy="412" r="22" fill="#22C0FF" fill-opacity="0.36"/>
+  <defs>
+    <linearGradient id="fundo" x1="140" y1="88" x2="1062" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2856"/>
+      <stop offset="1" stop-color="#121E40"/>
+    </linearGradient>
+  </defs>
+</svg>

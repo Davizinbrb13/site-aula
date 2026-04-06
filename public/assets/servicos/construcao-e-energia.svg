@@ -1,0 +1,26 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#111B39"/>
+  <rect x="64" y="64" width="1072" height="672" rx="36" fill="url(#fundo)"/>
+  <text x="96" y="124" fill="#F4F7FF" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">
+    CONSTRUCAO E ENERGIA
+  </text>
+  <path d="M194 588L398 378L564 506L806 238L1008 394V624H194V588Z" fill="#F4F7FF" fill-opacity="0.95"/>
+  <path d="M254 624V456L430 318L614 450V624" stroke="#131936" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M660 624V326L842 206L1004 324V624" stroke="#131936" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M744 438H922" stroke="#22C0FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M744 492H890" stroke="#8CB7FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M340 474H510" stroke="#22C0FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M330 548H430" stroke="#131936" stroke-width="18" stroke-linecap="round"/>
+  <path d="M474 548H524" stroke="#131936" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="930" cy="192" r="66" fill="#22C0FF" fill-opacity="0.2"/>
+  <path d="M930 136V248" stroke="#22C0FF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M874 192H986" stroke="#22C0FF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M891 153L969 231" stroke="#22C0FF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M969 153L891 231" stroke="#22C0FF" stroke-width="14" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="fundo" x1="110" y1="92" x2="1068" y2="706" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2856"/>
+      <stop offset="1" stop-color="#121D3D"/>
+    </linearGradient>
+  </defs>
+</svg>

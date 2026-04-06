@@ -1,0 +1,28 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#101936"/>
+  <rect x="64" y="64" width="1072" height="672" rx="36" fill="url(#fundo)"/>
+  <text x="96" y="124" fill="#F4F7FF" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">
+    DESENVOLVIMENTO DE MAQUINAS
+  </text>
+  <circle cx="378" cy="414" r="126" fill="#F4F7FF"/>
+  <circle cx="378" cy="414" r="52" fill="#131936"/>
+  <circle cx="778" cy="414" r="170" fill="#22C0FF" fill-opacity="0.2"/>
+  <circle cx="778" cy="414" r="108" fill="#F4F7FF"/>
+  <circle cx="778" cy="414" r="40" fill="#131936"/>
+  <path d="M378 246V292" stroke="#131936" stroke-width="18" stroke-linecap="round"/>
+  <path d="M378 536V582" stroke="#131936" stroke-width="18" stroke-linecap="round"/>
+  <path d="M210 414H256" stroke="#131936" stroke-width="18" stroke-linecap="round"/>
+  <path d="M500 414H546" stroke="#131936" stroke-width="18" stroke-linecap="round"/>
+  <path d="M660 414H896" stroke="#22C0FF" stroke-width="20" stroke-linecap="round"/>
+  <path d="M612 234L946 574" stroke="#8CB7FF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M946 234L612 574" stroke="#8CB7FF" stroke-width="14" stroke-linecap="round"/>
+  <rect x="184" y="188" width="272" height="90" rx="24" fill="#131936"/>
+  <path d="M230 234H410" stroke="#22C0FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M230 270H332" stroke="#8CB7FF" stroke-width="12" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="fundo" x1="128" y1="88" x2="1072" y2="704" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2856"/>
+      <stop offset="1" stop-color="#101936"/>
+    </linearGradient>
+  </defs>
+</svg>

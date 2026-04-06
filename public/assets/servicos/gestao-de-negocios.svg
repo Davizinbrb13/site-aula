@@ -1,0 +1,29 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#0E1733"/>
+  <rect x="64" y="64" width="1072" height="672" rx="36" fill="url(#fundo)"/>
+  <circle cx="240" cy="250" r="88" fill="#22C0FF" fill-opacity="0.18"/>
+  <circle cx="944" cy="548" r="108" fill="#22C0FF" fill-opacity="0.14"/>
+  <path d="M188 478C188 438.235 220.235 406 260 406H520C559.765 406 592 438.235 592 478V560C592 599.765 559.765 632 520 632H260C220.235 632 188 599.765 188 560V478Z" fill="#F4F7FF"/>
+  <path d="M642 248C642 208.235 674.235 176 714 176H938C977.765 176 1010 208.235 1010 248V352C1010 391.765 977.765 424 938 424H714C674.235 424 642 391.765 642 352V248Z" fill="#131936"/>
+  <path d="M690 300H960" stroke="#22C0FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M690 344H870" stroke="#8CB7FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M260 238L412 166L564 238V354L412 426L260 354V238Z" fill="#F4F7FF" fill-opacity="0.92"/>
+  <path d="M412 166V426" stroke="#22C0FF" stroke-width="14"/>
+  <path d="M260 238L412 320L564 238" stroke="#22C0FF" stroke-width="14"/>
+  <path d="M240 516H420" stroke="#131936" stroke-width="22" stroke-linecap="round"/>
+  <path d="M240 566H472" stroke="#6B7280" stroke-width="16" stroke-linecap="round"/>
+  <path d="M680 516L760 436L836 494L940 382" stroke="#F4F7FF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="680" cy="516" r="14" fill="#22C0FF"/>
+  <circle cx="760" cy="436" r="14" fill="#22C0FF"/>
+  <circle cx="836" cy="494" r="14" fill="#22C0FF"/>
+  <circle cx="940" cy="382" r="14" fill="#22C0FF"/>
+  <text x="96" y="124" fill="#F4F7FF" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">
+    GESTAO DE NEGOCIOS
+  </text>
+  <defs>
+    <linearGradient id="fundo" x1="132" y1="108" x2="1064" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2856"/>
+      <stop offset="1" stop-color="#0E1733"/>
+    </linearGradient>
+  </defs>
+</svg>
