@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import NavLink from "@/components/NavLink";
 import MenuMobileInstitucional from "@/components/HeaderMenuMobile";
 
 type LinkDeNavegacaoInstitucional = {
@@ -8,9 +9,8 @@ type LinkDeNavegacaoInstitucional = {
 };
 
 const linksPrincipaisDoSite: ReadonlyArray<LinkDeNavegacaoInstitucional> = [
-  { rotuloDeNavegacao: "Inicio", ancoraDeDestino: "/" },
   { rotuloDeNavegacao: "Sobre", ancoraDeDestino: "/#secao-apresentacao-institucional" },
-  { rotuloDeNavegacao: "Servicos", ancoraDeDestino: "/servicos" },
+  { rotuloDeNavegacao: "Servicos", ancoraDeDestino: "/#secao-servicos-institucionais" },
   { rotuloDeNavegacao: "Contato", ancoraDeDestino: "/#secao-contato-institucional" },
 ];
 
@@ -31,13 +31,14 @@ export default function CabecalhoInstitucional() {
 
         <nav className="hidden items-center gap-2 md:flex">
           {linksPrincipaisDoSite.map((linkPrincipal) => (
-            <Link
+            <NavLink
               key={linkPrincipal.ancoraDeDestino}
               href={linkPrincipal.ancoraDeDestino}
               className="rounded-md px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-primary-foreground transition-colors hover:bg-white/10 hover:text-meta-highlight"
+              activeClassName="bg-white/10 text-meta-highlight"
             >
               {linkPrincipal.rotuloDeNavegacao}
-            </Link>
+            </NavLink>
           ))}
         </nav>
 

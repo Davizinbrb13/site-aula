@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import NavLink from "@/components/NavLink";
 import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -44,12 +45,13 @@ export default function MenuMobileInstitucional({
           <nav className="flex flex-col gap-4 px-4">
             {linksDeNavegacao.map((linkDeNavegacao) => (
               <SheetClose asChild key={linkDeNavegacao.ancoraDeDestino}>
-                <Link
+                <NavLink
                   href={linkDeNavegacao.ancoraDeDestino}
                   className="rounded-md px-3 py-2 text-base font-bold uppercase tracking-[0.15em] transition-colors hover:bg-white/10 hover:text-meta-highlight"
+                  activeClassName="bg-white/10 text-meta-highlight"
                 >
                   {linkDeNavegacao.rotuloDeNavegacao}
-                </Link>
+                </NavLink>
               </SheetClose>
             ))}
           </nav>
